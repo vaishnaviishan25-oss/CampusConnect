@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+:root { --ink:#17233b; --muted:#65718a; --accent:#5b5ce2; --paper:#f5f7fc; }
+body { margin:0; font-family:Arial,sans-serif; color:var(--ink); background:var(--paper); line-height:1.6; }
+.hero { color:white; background:linear-gradient(125deg,#202b58,#5758ce); padding:24px max(6%,calc((100% - 1100px)/2)) 75px; }
+nav { display:flex; justify-content:space-between; gap:15px; align-items:center; }
+nav strong { font-size:1.2rem; } nav span { opacity:.8; font-size:.9rem; }
+.intro { max-width:650px; padding:65px 0 15px; }
+.eyebrow { letter-spacing:2px; font-size:.75rem; font-weight:bold; color:#c9cbff; }
+h1 { font-size:clamp(2.3rem,6vw,4rem); line-height:1.08; margin:10px 0; }
+.intro p:not(.eyebrow) { color:#e5e7ff; }
+.button { display:inline-block; background:white; color:#3436a4; padding:11px 18px; border-radius:8px; text-decoration:none; font-weight:bold; margin-top:12px; }
+.section { max-width:1100px; margin:55px auto; padding:0 22px; }
+h2 { margin-bottom:5px; } .muted { color:var(--muted); }
+.filters { display:flex; gap:12px; margin:25px 0; flex-wrap:wrap; }
+input,select { padding:12px; border:1px solid #d9deea; border-radius:8px; background:white; font:inherit; }
+input { flex:1; min-width:210px; }
+.event-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; }
+.card { background:white; padding:22px; border:1px solid #e5e8f1; border-radius:14px; box-shadow:0 8px 25px #26345b0b; }
+.tag { display:inline-block; color:#4c4cc4; background:#eeeeff; padding:4px 9px; border-radius:20px; font-size:.75rem; font-weight:bold; }
+.card h3 { margin:13px 0 5px; } .date { color:var(--muted); font-size:.9rem; }
+.card button { border:0; background:var(--accent); color:white; padding:9px 13px; border-radius:7px; cursor:pointer; }
+.callout { max-width:1056px; margin:0 auto 55px; padding:30px; border-radius:14px; background:#e9eaff; }
+.callout a { color:#3939ad; font-weight:bold; }
+footer { text-align:center; padding:25px; color:var(--muted); font-size:.85rem; }
+@media(max-width:500px){ nav span{display:none} .intro{padding-top:45px} }
